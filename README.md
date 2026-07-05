@@ -126,6 +126,48 @@ I am an enthusiastic and hardworking developer with strong communication, teamwo
 
 ---
 
+## 🎮 Additional Projects
+
+### 4. 🎲 Rock Paper Scissor Game
+**An interactive game implementation showcasing JavaScript logic and interactivity**
+
+- **Technologies:** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+- **Repository:** [View Code](https://github.com/karthik-babu-56/Rock-Paper-Scissor)
+
+---
+
+### 5. ⏱️ Pomodoro Timer
+**A productivity timer application using the Pomodoro Technique**
+
+- **Technologies:** ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+- **Repository:** [View Code](https://github.com/karthik-babu-56/pomodoro-timer)
+
+---
+
+### 6. 🎨 Blog Card
+**A stylish blog card component showcasing CSS design skills**
+
+- **Technologies:** ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+- **Repository:** [View Code](https://github.com/karthik-babu-56/blog-card)
+
+---
+
+### 7. 🌦️ Weather Application
+**A weather information application with real-time updates**
+
+- **Technologies:** ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+- **Repository:** [View Code](https://github.com/karthik-babu-56/weather-56)
+
+---
+
+### 8. 💼 Portfolio Website
+**A personal portfolio website showcasing skills and projects**
+
+- **Technologies:** ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+- **Repository:** [View Code](https://github.com/karthik-babu-56/portfolio-56)
+
+---
+
 ## 🌱 Currently Learning
 
 - **Full Stack Development** - Pursuing industry-ready certification with hands-on projects
